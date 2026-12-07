@@ -11,7 +11,7 @@ class Mrsk < Formula
   uses_from_macos "zsh"
 
   def install
-    system "make", "mrsk"
+    system "make", "mrsk", "MRSK_VERSION=#{version}"
     bin.install "mrsk"
 
     if OS.mac?
