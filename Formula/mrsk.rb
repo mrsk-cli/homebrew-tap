@@ -1,8 +1,8 @@
 class Mrsk < Formula
   desc "Manage Git worktrees beside a configured main checkout"
   homepage "https://github.com/mrsk-cli/mrsk"
-  url "https://github.com/mrsk-cli/mrsk/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "29a0dd8d30897eff21470d97902b7b2551da1d9c57e27385485a3b70a15c744e"
+  url "https://github.com/mrsk-cli/mrsk/archive/refs/tags/v0.1.4.tar.gz"
+  sha256 "f372aa87d984d565464bf07a14bf917373b87138d5781f4a319c7de14c8da2af"
   license "MIT"
 
   depends_on "open-code-review"
