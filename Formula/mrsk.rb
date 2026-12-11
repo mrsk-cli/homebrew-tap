@@ -1,8 +1,8 @@
 class Mrsk < Formula
   desc "Manage Git worktrees beside a configured main checkout"
   homepage "https://github.com/mrsk-cli/mrsk"
-  url "https://github.com/mrsk-cli/mrsk/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "f372aa87d984d565464bf07a14bf917373b87138d5781f4a319c7de14c8da2af"
+  url "https://github.com/mrsk-cli/mrsk/archive/refs/tags/v0.1.5.tar.gz"
+  sha256 "1cb02495ef0b8318fce09b500aae8d10cbf49e3f4a63e890588bad1084785501"
   license "MIT"
 
   depends_on "open-code-review"
@@ -11,7 +11,7 @@ class Mrsk < Formula
   uses_from_macos "zsh"
 
   def install
-    system "make", "mrsk"
+    system "make", "mrsk", "MRSK_VERSION=#{version}"
     bin.install "mrsk"
 
     if OS.mac?
